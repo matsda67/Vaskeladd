@@ -1,0 +1,1467 @@
+[
+  {
+    "id": "coat-designer",
+    "name": "Oversized ullkåpe, svart",
+    "store": "Acne Studios",
+    "price": 5900,
+    "currency": "NOK",
+    "category": "kåpe",
+    "color": "svart",
+    "tags": [
+      "kåpe",
+      "ull",
+      "svart",
+      "oversized",
+      "vinter"
+    ],
+    "productUrl": "https://example.com/acne/wool-coat",
+    "imageUrl": "https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "coat-mid",
+    "name": "Ullblanding kåpe, svart",
+    "store": "COS",
+    "price": 2490,
+    "currency": "NOK",
+    "category": "kåpe",
+    "color": "svart",
+    "tags": [
+      "kåpe",
+      "ull",
+      "svart",
+      "oversized",
+      "vinter"
+    ],
+    "productUrl": "https://example.com/cos/wool-coat",
+    "imageUrl": "https://images.unsplash.com/photo-1669575903350-9a349b411810?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "coat-budget",
+    "name": "Lang kåpe i ullmiks, svart",
+    "store": "H&M",
+    "price": 899,
+    "currency": "NOK",
+    "category": "kåpe",
+    "color": "svart",
+    "tags": [
+      "kåpe",
+      "ull",
+      "svart",
+      "oversized",
+      "vinter"
+    ],
+    "productUrl": "https://example.com/hm/wool-coat",
+    "imageUrl": "https://images.unsplash.com/photo-1647699926980-b7d360761521?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "coat-budget2",
+    "name": "Klassisk frakk, svart",
+    "store": "Zara",
+    "price": 1099,
+    "currency": "NOK",
+    "category": "kåpe",
+    "color": "svart",
+    "tags": [
+      "kåpe",
+      "ull",
+      "svart",
+      "vinter"
+    ],
+    "productUrl": "https://example.com/zara/wool-coat",
+    "imageUrl": "https://images.unsplash.com/photo-1608635680046-aebf91c1a9c8?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "trench-designer",
+    "name": "Trenchcoat i bomull, beige",
+    "store": "Burberry",
+    "price": 18900,
+    "currency": "NOK",
+    "category": "trenchcoat",
+    "color": "beige",
+    "tags": [
+      "trenchcoat",
+      "frakk",
+      "beige",
+      "klassisk",
+      "vår"
+    ],
+    "productUrl": "https://example.com/burberry/trench",
+    "imageUrl": "https://images.unsplash.com/photo-1676716105765-e19fe6a01851?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "trench-mid",
+    "name": "Trenchcoat, beige",
+    "store": "Mango",
+    "price": 1299,
+    "currency": "NOK",
+    "category": "trenchcoat",
+    "color": "beige",
+    "tags": [
+      "trenchcoat",
+      "frakk",
+      "beige",
+      "klassisk",
+      "vår"
+    ],
+    "productUrl": "https://example.com/mango/trench",
+    "imageUrl": "https://images.unsplash.com/photo-1592327877233-90b9bfd92e48?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "trench-budget",
+    "name": "Trenchcoat med belte, beige",
+    "store": "H&M",
+    "price": 699,
+    "currency": "NOK",
+    "category": "trenchcoat",
+    "color": "beige",
+    "tags": [
+      "trenchcoat",
+      "frakk",
+      "beige",
+      "vår"
+    ],
+    "productUrl": "https://example.com/hm/trench",
+    "imageUrl": "https://images.unsplash.com/photo-1633821879282-0c4e91f96232?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sneaker-designer",
+    "name": "Lærsneakers, hvit",
+    "store": "Common Projects",
+    "price": 4200,
+    "currency": "NOK",
+    "category": "sneakers",
+    "color": "hvit",
+    "tags": [
+      "sneakers",
+      "sko",
+      "hvit",
+      "lær",
+      "minimalistisk"
+    ],
+    "productUrl": "https://example.com/cp/sneakers",
+    "imageUrl": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sneaker-mid",
+    "name": "Stan Smith, hvit",
+    "store": "Adidas",
+    "price": 1199,
+    "currency": "NOK",
+    "category": "sneakers",
+    "color": "hvit",
+    "tags": [
+      "sneakers",
+      "sko",
+      "hvit",
+      "lær",
+      "minimalistisk"
+    ],
+    "productUrl": "https://example.com/adidas/stan-smith",
+    "imageUrl": "https://images.unsplash.com/photo-1512374382149-233c42b6a83b?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sneaker-budget",
+    "name": "Hvite sneakers i lærimitasjon",
+    "store": "Zara",
+    "price": 499,
+    "currency": "NOK",
+    "category": "sneakers",
+    "color": "hvit",
+    "tags": [
+      "sneakers",
+      "sko",
+      "hvit",
+      "minimalistisk"
+    ],
+    "productUrl": "https://example.com/zara/sneakers",
+    "imageUrl": "https://images.unsplash.com/photo-1626379616459-b2ce1d9decbc?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sneaker-budget2",
+    "name": "Basic hvite sneakers",
+    "store": "Lindex",
+    "price": 349,
+    "currency": "NOK",
+    "category": "sneakers",
+    "color": "hvit",
+    "tags": [
+      "sneakers",
+      "sko",
+      "hvit"
+    ],
+    "productUrl": "https://example.com/lindex/sneakers",
+    "imageUrl": "https://images.unsplash.com/photo-1597350584914-55bb62285896?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "denim-designer",
+    "name": "Denimjakke, lys blå",
+    "store": "Levi's Made & Crafted",
+    "price": 2790,
+    "currency": "NOK",
+    "category": "denimjakke",
+    "color": "blå",
+    "tags": [
+      "denimjakke",
+      "jeansjakke",
+      "blå",
+      "denim",
+      "casual"
+    ],
+    "productUrl": "https://example.com/levis-mc/denim",
+    "imageUrl": "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "denim-mid",
+    "name": "Trucker denimjakke, blå",
+    "store": "Levi's",
+    "price": 1099,
+    "currency": "NOK",
+    "category": "denimjakke",
+    "color": "blå",
+    "tags": [
+      "denimjakke",
+      "jeansjakke",
+      "blå",
+      "denim",
+      "casual"
+    ],
+    "productUrl": "https://example.com/levis/trucker",
+    "imageUrl": "https://images.unsplash.com/photo-1537465978529-d23b17165b3b?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "denim-budget",
+    "name": "Denimjakke, lys blå",
+    "store": "H&M",
+    "price": 449,
+    "currency": "NOK",
+    "category": "denimjakke",
+    "color": "blå",
+    "tags": [
+      "denimjakke",
+      "jeansjakke",
+      "blå",
+      "denim",
+      "casual"
+    ],
+    "productUrl": "https://example.com/hm/denim",
+    "imageUrl": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "dress-designer",
+    "name": "Blomstrete sommerkjole, midi",
+    "store": "Ganni",
+    "price": 2900,
+    "currency": "NOK",
+    "category": "kjole",
+    "color": "blomstret",
+    "tags": [
+      "kjole",
+      "sommerkjole",
+      "blomstret",
+      "midi",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/ganni/floral-dress",
+    "imageUrl": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "dress-mid",
+    "name": "Blomstrete midikjole",
+    "store": "& Other Stories",
+    "price": 990,
+    "currency": "NOK",
+    "category": "kjole",
+    "color": "blomstret",
+    "tags": [
+      "kjole",
+      "sommerkjole",
+      "blomstret",
+      "midi",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/stories/floral-dress",
+    "imageUrl": "https://images.unsplash.com/photo-1542295669297-4d352b042bca?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "dress-budget",
+    "name": "Sommerkjole med blomster",
+    "store": "Cubus",
+    "price": 399,
+    "currency": "NOK",
+    "category": "kjole",
+    "color": "blomstret",
+    "tags": [
+      "kjole",
+      "sommerkjole",
+      "blomstret",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/cubus/floral-dress",
+    "imageUrl": "https://images.unsplash.com/photo-1511130558090-00af810c21b1?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-designer",
+    "name": "Strikkegenser i merinoull, beige",
+    "store": "Holzweiler",
+    "price": 2490,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "beige",
+    "tags": [
+      "strikkegenser",
+      "genser",
+      "beige",
+      "ull",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/holzweiler/knit",
+    "imageUrl": "https://images.unsplash.com/photo-1631541909061-71e349d1f203?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-mid",
+    "name": "Strikkegenser, beige",
+    "store": "COS",
+    "price": 990,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "beige",
+    "tags": [
+      "strikkegenser",
+      "genser",
+      "beige",
+      "ull",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/cos/knit",
+    "imageUrl": "https://images.unsplash.com/photo-1601379327928-bedfaf9da2d0?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-budget",
+    "name": "Myk strikkegenser, beige",
+    "store": "H&M",
+    "price": 349,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "beige",
+    "tags": [
+      "strikkegenser",
+      "genser",
+      "beige",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/hm/knit",
+    "imageUrl": "https://images.unsplash.com/photo-1615310748170-29d7088865ad?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "boots-designer",
+    "name": "Skinnstøvletter, svart",
+    "store": "Acne Studios",
+    "price": 4900,
+    "currency": "NOK",
+    "category": "støvletter",
+    "color": "svart",
+    "tags": [
+      "støvletter",
+      "boots",
+      "svart",
+      "skinn",
+      "sko"
+    ],
+    "productUrl": "https://example.com/acne/boots",
+    "imageUrl": "https://images.unsplash.com/photo-1605733160314-4fc7dac4bb16?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "boots-mid",
+    "name": "Chelsea boots i skinn, svart",
+    "store": "Vagabond",
+    "price": 1499,
+    "currency": "NOK",
+    "category": "støvletter",
+    "color": "svart",
+    "tags": [
+      "støvletter",
+      "boots",
+      "svart",
+      "skinn",
+      "sko"
+    ],
+    "productUrl": "https://example.com/vagabond/chelsea",
+    "imageUrl": "https://images.unsplash.com/photo-1610398752800-146f269dfcc8?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "boots-budget",
+    "name": "Svarte boots",
+    "store": "Bianco",
+    "price": 799,
+    "currency": "NOK",
+    "category": "støvletter",
+    "color": "svart",
+    "tags": [
+      "støvletter",
+      "boots",
+      "svart",
+      "sko"
+    ],
+    "productUrl": "https://example.com/bianco/boots",
+    "imageUrl": "https://images.unsplash.com/photo-1605732440685-d0654d81aa30?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tee-designer",
+    "name": "Stripet langermet topp",
+    "store": "Saint James",
+    "price": 1290,
+    "currency": "NOK",
+    "category": "topp",
+    "color": "stripet",
+    "tags": [
+      "topp",
+      "stripet",
+      "marine",
+      "bomull",
+      "basic"
+    ],
+    "productUrl": "https://example.com/saintjames/stripe",
+    "imageUrl": "https://images.unsplash.com/photo-1618786177957-29d9b6b26d8a?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tee-mid",
+    "name": "Stripet bomullstopp",
+    "store": "Arket",
+    "price": 390,
+    "currency": "NOK",
+    "category": "topp",
+    "color": "stripet",
+    "tags": [
+      "topp",
+      "stripet",
+      "marine",
+      "bomull",
+      "basic"
+    ],
+    "productUrl": "https://example.com/arket/stripe",
+    "imageUrl": "https://images.unsplash.com/photo-1591224615614-e300d72e37c5?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tee-budget",
+    "name": "Stripet genser",
+    "store": "H&M",
+    "price": 149,
+    "currency": "NOK",
+    "category": "topp",
+    "color": "stripet",
+    "tags": [
+      "topp",
+      "stripet",
+      "marine",
+      "basic"
+    ],
+    "productUrl": "https://example.com/hm/stripe",
+    "imageUrl": "https://images.unsplash.com/photo-1589810635657-232948472d98?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "leather-designer",
+    "name": "Skinnjakke, svart",
+    "store": "Saint Laurent",
+    "price": 32900,
+    "currency": "NOK",
+    "category": "skinnjakke",
+    "color": "svart",
+    "tags": [
+      "skinnjakke",
+      "jakke",
+      "svart",
+      "skinn",
+      "biker"
+    ],
+    "productUrl": "https://example.com/ysl/leather-jacket",
+    "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "leather-mid",
+    "name": "Bikerjakke i skinn, svart",
+    "store": "AllSaints",
+    "price": 4500,
+    "currency": "NOK",
+    "category": "skinnjakke",
+    "color": "svart",
+    "tags": [
+      "skinnjakke",
+      "jakke",
+      "svart",
+      "skinn",
+      "biker"
+    ],
+    "productUrl": "https://example.com/allsaints/biker",
+    "imageUrl": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "leather-budget",
+    "name": "Skinnjakke i lærimitasjon, svart",
+    "store": "Zara",
+    "price": 999,
+    "currency": "NOK",
+    "category": "skinnjakke",
+    "color": "svart",
+    "tags": [
+      "skinnjakke",
+      "jakke",
+      "svart",
+      "biker"
+    ],
+    "productUrl": "https://example.com/zara/leather-jacket",
+    "imageUrl": "https://images.unsplash.com/photo-1623854156816-4c4fc355ffc7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "blazer-designer",
+    "name": "Skreddersydd blazer, marineblå",
+    "store": "The Row",
+    "price": 18900,
+    "currency": "NOK",
+    "category": "blazer",
+    "color": "marineblå",
+    "tags": [
+      "blazer",
+      "dressjakke",
+      "marineblå",
+      "skreddersydd"
+    ],
+    "productUrl": "https://example.com/therow/blazer",
+    "imageUrl": "https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "blazer-mid",
+    "name": "Enkeltspent blazer, marineblå",
+    "store": "Massimo Dutti",
+    "price": 1990,
+    "currency": "NOK",
+    "category": "blazer",
+    "color": "marineblå",
+    "tags": [
+      "blazer",
+      "dressjakke",
+      "marineblå"
+    ],
+    "productUrl": "https://example.com/massimodutti/blazer",
+    "imageUrl": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "blazer-budget",
+    "name": "Blazer med knapper, marineblå",
+    "store": "Mango",
+    "price": 899,
+    "currency": "NOK",
+    "category": "blazer",
+    "color": "marineblå",
+    "tags": [
+      "blazer",
+      "dressjakke",
+      "marineblå"
+    ],
+    "productUrl": "https://example.com/mango/blazer",
+    "imageUrl": "https://images.unsplash.com/photo-1618886614638-80e3c103d31a?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "shirt-designer",
+    "name": "Poplinskjorte i bomull, hvit",
+    "store": "Totême",
+    "price": 3200,
+    "currency": "NOK",
+    "category": "skjorte",
+    "color": "hvit",
+    "tags": [
+      "skjorte",
+      "hvit",
+      "bomull",
+      "poplin",
+      "klassisk"
+    ],
+    "productUrl": "https://example.com/toteme/shirt",
+    "imageUrl": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "shirt-mid",
+    "name": "Oversized skjorte, hvit",
+    "store": "COS",
+    "price": 790,
+    "currency": "NOK",
+    "category": "skjorte",
+    "color": "hvit",
+    "tags": [
+      "skjorte",
+      "hvit",
+      "bomull",
+      "oversized"
+    ],
+    "productUrl": "https://example.com/cos/shirt",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "shirt-budget",
+    "name": "Bomullsskjorte, hvit",
+    "store": "Uniqlo",
+    "price": 349,
+    "currency": "NOK",
+    "category": "skjorte",
+    "color": "hvit",
+    "tags": [
+      "skjorte",
+      "hvit",
+      "bomull"
+    ],
+    "productUrl": "https://example.com/uniqlo/shirt",
+    "imageUrl": "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "jeans-designer",
+    "name": "Straight jeans, mørk blå",
+    "store": "Agolde",
+    "price": 2400,
+    "currency": "NOK",
+    "category": "jeans",
+    "color": "blå",
+    "tags": [
+      "jeans",
+      "dongeribukse",
+      "blå",
+      "denim",
+      "straight"
+    ],
+    "productUrl": "https://example.com/agolde/jeans",
+    "imageUrl": "https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "jeans-mid",
+    "name": "501 Original jeans, blå",
+    "store": "Levi's",
+    "price": 1199,
+    "currency": "NOK",
+    "category": "jeans",
+    "color": "blå",
+    "tags": [
+      "jeans",
+      "dongeribukse",
+      "blå",
+      "denim",
+      "straight"
+    ],
+    "productUrl": "https://example.com/levis/501",
+    "imageUrl": "https://images.unsplash.com/photo-1604176354204-9268737828e4?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "jeans-budget",
+    "name": "Straight jeans, blå",
+    "store": "Gina Tricot",
+    "price": 499,
+    "currency": "NOK",
+    "category": "jeans",
+    "color": "blå",
+    "tags": [
+      "jeans",
+      "dongeribukse",
+      "blå",
+      "denim"
+    ],
+    "productUrl": "https://example.com/ginatricot/jeans",
+    "imageUrl": "https://images.unsplash.com/photo-1637069585336-827b298fe84a?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "jeans-budget2",
+    "name": "Slim straight jeans, blå",
+    "store": "Uniqlo",
+    "price": 399,
+    "currency": "NOK",
+    "category": "jeans",
+    "color": "blå",
+    "tags": [
+      "jeans",
+      "dongeribukse",
+      "blå",
+      "denim"
+    ],
+    "productUrl": "https://example.com/uniqlo/jeans",
+    "imageUrl": "https://images.unsplash.com/photo-1714729382668-7bc3bb261662?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "hoodie-designer",
+    "name": "Hettegenser i bomull, grå",
+    "store": "Fear of God Essentials",
+    "price": 1400,
+    "currency": "NOK",
+    "category": "hettegenser",
+    "color": "grå",
+    "tags": [
+      "hettegenser",
+      "hoodie",
+      "grå",
+      "bomull",
+      "casual"
+    ],
+    "productUrl": "https://example.com/essentials/hoodie",
+    "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "hoodie-mid",
+    "name": "Sportswear hettegenser, grå",
+    "store": "Nike",
+    "price": 699,
+    "currency": "NOK",
+    "category": "hettegenser",
+    "color": "grå",
+    "tags": [
+      "hettegenser",
+      "hoodie",
+      "grå",
+      "bomull",
+      "sport"
+    ],
+    "productUrl": "https://example.com/nike/hoodie",
+    "imageUrl": "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "hoodie-budget",
+    "name": "Hettegenser, gråmelert",
+    "store": "H&M",
+    "price": 299,
+    "currency": "NOK",
+    "category": "hettegenser",
+    "color": "grå",
+    "tags": [
+      "hettegenser",
+      "hoodie",
+      "grå",
+      "bomull"
+    ],
+    "productUrl": "https://example.com/hm/hoodie",
+    "imageUrl": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "puffer-designer",
+    "name": "Dunjakke, svart",
+    "store": "Moncler",
+    "price": 14900,
+    "currency": "NOK",
+    "category": "dunjakke",
+    "color": "svart",
+    "tags": [
+      "dunjakke",
+      "pufferjakke",
+      "svart",
+      "vinter",
+      "dun"
+    ],
+    "productUrl": "https://example.com/moncler/puffer",
+    "imageUrl": "https://images.unsplash.com/photo-1706765779494-2705542ebe74?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "puffer-mid",
+    "name": "Nuptse dunjakke, svart",
+    "store": "The North Face",
+    "price": 3500,
+    "currency": "NOK",
+    "category": "dunjakke",
+    "color": "svart",
+    "tags": [
+      "dunjakke",
+      "pufferjakke",
+      "svart",
+      "vinter",
+      "dun"
+    ],
+    "productUrl": "https://example.com/tnf/nuptse",
+    "imageUrl": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "puffer-budget",
+    "name": "Vattert pufferjakke, svart",
+    "store": "Uniqlo",
+    "price": 999,
+    "currency": "NOK",
+    "category": "dunjakke",
+    "color": "svart",
+    "tags": [
+      "dunjakke",
+      "pufferjakke",
+      "svart",
+      "vinter"
+    ],
+    "productUrl": "https://example.com/uniqlo/puffer",
+    "imageUrl": "https://images.unsplash.com/photo-1557418669-db3f781a58c0?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "skirt-designer",
+    "name": "Plissert midiskjørt, sort",
+    "store": "Reformation",
+    "price": 2200,
+    "currency": "NOK",
+    "category": "skjørt",
+    "color": "svart",
+    "tags": [
+      "skjørt",
+      "midiskjørt",
+      "svart",
+      "plissé",
+      "elegant"
+    ],
+    "productUrl": "https://example.com/reformation/skirt",
+    "imageUrl": "https://images.unsplash.com/photo-1533659828870-95ee305cee3e?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "skirt-mid",
+    "name": "Plissert skjørt, sort",
+    "store": "& Other Stories",
+    "price": 690,
+    "currency": "NOK",
+    "category": "skjørt",
+    "color": "svart",
+    "tags": [
+      "skjørt",
+      "midiskjørt",
+      "svart",
+      "plissé"
+    ],
+    "productUrl": "https://example.com/stories/skirt",
+    "imageUrl": "https://images.unsplash.com/photo-1778590328057-5cb7f6af0d2d?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "skirt-budget",
+    "name": "Midiskjørt med fall, sort",
+    "store": "H&M",
+    "price": 299,
+    "currency": "NOK",
+    "category": "skjørt",
+    "color": "svart",
+    "tags": [
+      "skjørt",
+      "midiskjørt",
+      "svart"
+    ],
+    "productUrl": "https://example.com/hm/skirt",
+    "imageUrl": "https://images.unsplash.com/photo-1762343041454-8f1fdd459811?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "chinos-designer",
+    "name": "Vide bukser i ull, beige",
+    "store": "Totême",
+    "price": 3100,
+    "currency": "NOK",
+    "category": "bukse",
+    "color": "beige",
+    "tags": [
+      "bukse",
+      "chinos",
+      "beige",
+      "vid",
+      "ull"
+    ],
+    "productUrl": "https://example.com/toteme/trousers",
+    "imageUrl": "https://images.unsplash.com/photo-1632282005753-29f80ed13c93?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "chinos-mid",
+    "name": "Chinos med press, beige",
+    "store": "Massimo Dutti",
+    "price": 1090,
+    "currency": "NOK",
+    "category": "bukse",
+    "color": "beige",
+    "tags": [
+      "bukse",
+      "chinos",
+      "beige"
+    ],
+    "productUrl": "https://example.com/massimodutti/chinos",
+    "imageUrl": "https://images.unsplash.com/photo-1759825413442-060ed08812ab?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "chinos-budget",
+    "name": "Vide bukser, beige",
+    "store": "Uniqlo",
+    "price": 449,
+    "currency": "NOK",
+    "category": "bukse",
+    "color": "beige",
+    "tags": [
+      "bukse",
+      "chinos",
+      "beige",
+      "vid"
+    ],
+    "productUrl": "https://example.com/uniqlo/trousers",
+    "imageUrl": "https://images.unsplash.com/photo-1766056278792-d5b15656b7e8?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "loafer-designer",
+    "name": "Loafers i skinn, svart",
+    "store": "Gucci",
+    "price": 9500,
+    "currency": "NOK",
+    "category": "loafers",
+    "color": "svart",
+    "tags": [
+      "loafers",
+      "sko",
+      "svart",
+      "skinn",
+      "klassisk"
+    ],
+    "productUrl": "https://example.com/gucci/loafer",
+    "imageUrl": "https://images.unsplash.com/photo-1616406432452-07bc5938759d?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "loafer-mid",
+    "name": "Penny loafers i skinn, svart",
+    "store": "Vagabond",
+    "price": 1599,
+    "currency": "NOK",
+    "category": "loafers",
+    "color": "svart",
+    "tags": [
+      "loafers",
+      "sko",
+      "svart",
+      "skinn"
+    ],
+    "productUrl": "https://example.com/vagabond/loafer",
+    "imageUrl": "https://images.unsplash.com/photo-1662541089338-c7d53b88be70?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "loafer-budget",
+    "name": "Loafers, svart",
+    "store": "Bianco",
+    "price": 699,
+    "currency": "NOK",
+    "category": "loafers",
+    "color": "svart",
+    "tags": [
+      "loafers",
+      "sko",
+      "svart"
+    ],
+    "productUrl": "https://example.com/bianco/loafer",
+    "imageUrl": "https://images.unsplash.com/photo-1631978278971-9afda1670882?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "heels-designer",
+    "name": "Slingback-pumps, svart",
+    "store": "Jimmy Choo",
+    "price": 6900,
+    "currency": "NOK",
+    "category": "høyhælte",
+    "color": "svart",
+    "tags": [
+      "høyhælte",
+      "pumps",
+      "svart",
+      "stiletthæl",
+      "fest"
+    ],
+    "productUrl": "https://example.com/jimmychoo/heels",
+    "imageUrl": "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "heels-mid",
+    "name": "Pumps med hæl, svart",
+    "store": "Steve Madden",
+    "price": 1290,
+    "currency": "NOK",
+    "category": "høyhælte",
+    "color": "svart",
+    "tags": [
+      "høyhælte",
+      "pumps",
+      "svart",
+      "fest"
+    ],
+    "productUrl": "https://example.com/stevemadden/heels",
+    "imageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "heels-budget",
+    "name": "Spisse pumps, svart",
+    "store": "NA-KD",
+    "price": 599,
+    "currency": "NOK",
+    "category": "høyhælte",
+    "color": "svart",
+    "tags": [
+      "høyhælte",
+      "pumps",
+      "svart"
+    ],
+    "productUrl": "https://example.com/nakd/heels",
+    "imageUrl": "https://images.unsplash.com/photo-1573100925118-870b8efc799d?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sandal-designer",
+    "name": "Flate skinnsandaler, tan",
+    "store": "The Row",
+    "price": 8900,
+    "currency": "NOK",
+    "category": "sandaler",
+    "color": "tan",
+    "tags": [
+      "sandaler",
+      "sko",
+      "tan",
+      "skinn",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/therow/sandal",
+    "imageUrl": "https://images.unsplash.com/photo-1603487742131-4160ec999306?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sandal-mid",
+    "name": "Arizona sandaler, tan",
+    "store": "Birkenstock",
+    "price": 1090,
+    "currency": "NOK",
+    "category": "sandaler",
+    "color": "tan",
+    "tags": [
+      "sandaler",
+      "sko",
+      "tan",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/birkenstock/arizona",
+    "imageUrl": "https://images.unsplash.com/photo-1618615098938-84fc29796e76?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sandal-budget",
+    "name": "Flate sandaler med spenne, tan",
+    "store": "Zara",
+    "price": 399,
+    "currency": "NOK",
+    "category": "sandaler",
+    "color": "tan",
+    "tags": [
+      "sandaler",
+      "sko",
+      "tan",
+      "sommer"
+    ],
+    "productUrl": "https://example.com/zara/sandal",
+    "imageUrl": "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "cardigan-designer",
+    "name": "Strikkejakke i kashmir, kremhvit",
+    "store": "& Daughter",
+    "price": 4900,
+    "currency": "NOK",
+    "category": "cardigan",
+    "color": "kremhvit",
+    "tags": [
+      "cardigan",
+      "strikkejakke",
+      "kremhvit",
+      "kashmir",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/anddaughter/cardigan",
+    "imageUrl": "https://images.unsplash.com/photo-1610288311735-39b7facbd095?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "cardigan-mid",
+    "name": "Strikkejakke med knapper, kremhvit",
+    "store": "COS",
+    "price": 990,
+    "currency": "NOK",
+    "category": "cardigan",
+    "color": "kremhvit",
+    "tags": [
+      "cardigan",
+      "strikkejakke",
+      "kremhvit",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/cos/cardigan",
+    "imageUrl": "https://images.unsplash.com/photo-1581497396202-5645e76a3a8e?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "cardigan-budget",
+    "name": "Myk strikkejakke, kremhvit",
+    "store": "Monki",
+    "price": 399,
+    "currency": "NOK",
+    "category": "cardigan",
+    "color": "kremhvit",
+    "tags": [
+      "cardigan",
+      "strikkejakke",
+      "kremhvit",
+      "strikk"
+    ],
+    "productUrl": "https://example.com/monki/cardigan",
+    "imageUrl": "https://images.unsplash.com/photo-1579206464424-7e43a81cadc1?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sweatpants-designer",
+    "name": "Joggebukse i bomull, grå",
+    "store": "Acne Studios",
+    "price": 2900,
+    "currency": "NOK",
+    "category": "joggebukse",
+    "color": "grå",
+    "tags": [
+      "joggebukse",
+      "sweatpants",
+      "grå",
+      "bomull",
+      "casual"
+    ],
+    "productUrl": "https://example.com/acne/sweatpants",
+    "imageUrl": "https://images.unsplash.com/photo-1650461970708-7bf32499516d?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sweatpants-mid",
+    "name": "Club joggebukse, grå",
+    "store": "Nike",
+    "price": 599,
+    "currency": "NOK",
+    "category": "joggebukse",
+    "color": "grå",
+    "tags": [
+      "joggebukse",
+      "sweatpants",
+      "grå",
+      "sport"
+    ],
+    "productUrl": "https://example.com/nike/sweatpants",
+    "imageUrl": "https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sweatpants-budget",
+    "name": "Joggebukse, gråmelert",
+    "store": "H&M",
+    "price": 249,
+    "currency": "NOK",
+    "category": "joggebukse",
+    "color": "grå",
+    "tags": [
+      "joggebukse",
+      "sweatpants",
+      "grå"
+    ],
+    "productUrl": "https://example.com/hm/sweatpants",
+    "imageUrl": "https://images.unsplash.com/photo-1590330297626-d7aff25a0431?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sunglasses-designer",
+    "name": "Wayfarer solbriller, svart",
+    "store": "Ray-Ban",
+    "price": 1790,
+    "currency": "NOK",
+    "category": "solbriller",
+    "color": "svart",
+    "tags": [
+      "solbriller",
+      "accessory",
+      "svart",
+      "wayfarer"
+    ],
+    "productUrl": "https://example.com/rayban/wayfarer",
+    "imageUrl": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sunglasses-mid",
+    "name": "Firkantede solbriller, svart",
+    "store": "Le Specs",
+    "price": 690,
+    "currency": "NOK",
+    "category": "solbriller",
+    "color": "svart",
+    "tags": [
+      "solbriller",
+      "accessory",
+      "svart"
+    ],
+    "productUrl": "https://example.com/lespecs/sunglasses",
+    "imageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "sunglasses-budget",
+    "name": "Solbriller med tykk innfatning, svart",
+    "store": "Monki",
+    "price": 199,
+    "currency": "NOK",
+    "category": "solbriller",
+    "color": "svart",
+    "tags": [
+      "solbriller",
+      "accessory",
+      "svart"
+    ],
+    "productUrl": "https://example.com/monki/sunglasses",
+    "imageUrl": "https://images.unsplash.com/photo-1577803645773-f96470509666?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "bag-designer",
+    "name": "Skulderveske i skinn, brun",
+    "store": "Polène",
+    "price": 4200,
+    "currency": "NOK",
+    "category": "veske",
+    "color": "brun",
+    "tags": [
+      "veske",
+      "bag",
+      "brun",
+      "skinn",
+      "skulderveske"
+    ],
+    "productUrl": "https://example.com/polene/bag",
+    "imageUrl": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "bag-mid",
+    "name": "Veske i skinnlook, brun",
+    "store": "Mango",
+    "price": 899,
+    "currency": "NOK",
+    "category": "veske",
+    "color": "brun",
+    "tags": [
+      "veske",
+      "bag",
+      "brun",
+      "skulderveske"
+    ],
+    "productUrl": "https://example.com/mango/bag",
+    "imageUrl": "https://images.unsplash.com/photo-1705909237050-7a7625b47fac?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "bag-budget",
+    "name": "Skulderveske, brun",
+    "store": "Lindex",
+    "price": 399,
+    "currency": "NOK",
+    "category": "veske",
+    "color": "brun",
+    "tags": [
+      "veske",
+      "bag",
+      "brun"
+    ],
+    "productUrl": "https://example.com/lindex/bag",
+    "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=750&fit=crop&q=80"
+  },
+
+  {
+    "id": "knit-green-designer",
+    "name": "Strikkegenser, mørkegrønn",
+    "store": "Ganni",
+    "price": 1990,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grønn",
+    "tags": ["strikkegenser", "genser", "grønn", "ull", "strikk"],
+    "productUrl": "https://example.com/ganni/green-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1580331451062-99ff652288d7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-green-mid",
+    "name": "Strikket genser, grønn",
+    "store": "COS",
+    "price": 890,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grønn",
+    "tags": ["strikkegenser", "genser", "grønn", "ull", "strikk"],
+    "productUrl": "https://example.com/cos/green-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1580331451062-99ff652288d7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-green-budget",
+    "name": "Myk genser, grønn",
+    "store": "H&M",
+    "price": 349,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grønn",
+    "tags": ["strikkegenser", "genser", "grønn", "strikk"],
+    "productUrl": "https://example.com/hm/green-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1580331451062-99ff652288d7?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-blue-designer",
+    "name": "Strikkegenser, lyseblå",
+    "store": "Samsøe Samsøe",
+    "price": 1490,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "blå",
+    "tags": ["strikkegenser", "genser", "blå", "lyseblå", "strikk"],
+    "productUrl": "https://example.com/samsoe/blue-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1587878423573-2ae874dd1f21?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-blue-mid",
+    "name": "Strikket genser, lyseblå",
+    "store": "Arket",
+    "price": 790,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "blå",
+    "tags": ["strikkegenser", "genser", "blå", "lyseblå", "strikk"],
+    "productUrl": "https://example.com/arket/blue-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1587878423573-2ae874dd1f21?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-blue-budget",
+    "name": "Genser, lyseblå",
+    "store": "Lindex",
+    "price": 299,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "blå",
+    "tags": ["strikkegenser", "genser", "blå", "lyseblå", "strikk"],
+    "productUrl": "https://example.com/lindex/blue-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1587878423573-2ae874dd1f21?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-grey-designer",
+    "name": "Kabelstrikket genser, grå",
+    "store": "Holzweiler",
+    "price": 2290,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grå",
+    "tags": ["strikkegenser", "genser", "grå", "ull", "kabelstrikk"],
+    "productUrl": "https://example.com/holzweiler/grey-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1640786443594-408d1d5a6298?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-grey-mid",
+    "name": "Strikket genser med høy hals, grå",
+    "store": "COS",
+    "price": 950,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grå",
+    "tags": ["strikkegenser", "genser", "grå", "ull", "strikk"],
+    "productUrl": "https://example.com/cos/grey-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1640786443594-408d1d5a6298?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "knit-grey-budget",
+    "name": "Genser, gråmelert",
+    "store": "Cubus",
+    "price": 329,
+    "currency": "NOK",
+    "category": "strikkegenser",
+    "color": "grå",
+    "tags": ["strikkegenser", "genser", "grå", "strikk"],
+    "productUrl": "https://example.com/cubus/grey-knit",
+    "imageUrl": "https://images.unsplash.com/photo-1640786443594-408d1d5a6298?w=600&h=750&fit=crop&q=80"
+  },
+
+  {
+    "id": "tshirt-black-designer",
+    "name": "T-skjorte i bomull, svart",
+    "store": "Acne Studios",
+    "price": 990,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "svart",
+    "tags": ["t-skjorte", "tshirt", "svart", "bomull", "basic"],
+    "productUrl": "https://example.com/acne/black-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-black-mid",
+    "name": "Bomulls-t-skjorte, svart",
+    "store": "COS",
+    "price": 290,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "svart",
+    "tags": ["t-skjorte", "tshirt", "svart", "bomull", "basic"],
+    "productUrl": "https://example.com/cos/black-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-black-budget",
+    "name": "Basic t-skjorte, svart",
+    "store": "H&M",
+    "price": 99,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "svart",
+    "tags": ["t-skjorte", "tshirt", "svart", "basic"],
+    "productUrl": "https://example.com/hm/black-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-green-designer",
+    "name": "T-skjorte i tung bomull, salviegrønn",
+    "store": "Arket",
+    "price": 390,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "grønn",
+    "tags": ["t-skjorte", "tshirt", "grønn", "bomull", "basic"],
+    "productUrl": "https://example.com/arket/green-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-green-mid",
+    "name": "T-skjorte, grønn",
+    "store": "Uniqlo",
+    "price": 199,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "grønn",
+    "tags": ["t-skjorte", "tshirt", "grønn", "bomull", "basic"],
+    "productUrl": "https://example.com/uniqlo/green-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-green-budget",
+    "name": "Basic t-skjorte, grønn",
+    "store": "H&M",
+    "price": 99,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "grønn",
+    "tags": ["t-skjorte", "tshirt", "grønn", "basic"],
+    "productUrl": "https://example.com/hm/green-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-navy-designer",
+    "name": "T-skjorte i pima-bomull, marineblå",
+    "store": "Sunspel",
+    "price": 890,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "marineblå",
+    "tags": ["t-skjorte", "tshirt", "marineblå", "blå", "bomull"],
+    "productUrl": "https://example.com/sunspel/navy-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1621951753015-740c699ab970?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-navy-mid",
+    "name": "T-skjorte, marineblå",
+    "store": "Uniqlo",
+    "price": 199,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "marineblå",
+    "tags": ["t-skjorte", "tshirt", "marineblå", "blå", "bomull"],
+    "productUrl": "https://example.com/uniqlo/navy-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1621951753015-740c699ab970?w=600&h=750&fit=crop&q=80"
+  },
+  {
+    "id": "tshirt-navy-budget",
+    "name": "Basic t-skjorte, marineblå",
+    "store": "Cubus",
+    "price": 129,
+    "currency": "NOK",
+    "category": "t-skjorte",
+    "color": "marineblå",
+    "tags": ["t-skjorte", "tshirt", "marineblå", "blå"],
+    "productUrl": "https://example.com/cubus/navy-tee",
+    "imageUrl": "https://images.unsplash.com/photo-1621951753015-740c699ab970?w=600&h=750&fit=crop&q=80"
+  }
+]
