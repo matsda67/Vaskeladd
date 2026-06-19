@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plaggjakt – finn plagget billigere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">👗</span>
+      <span>Plaggjakt</span>
+    </div>
+    <div class="engine" id="engine"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Funnet noe fint, men for dyrt?</h1>
+      <p class="lead">Last opp et bilde av plagget, så finner vi lignende plagg fra andre nettbutikker – og sammenligner prisen.</p>
+    </section>
+
+    <section class="filter" id="filter">
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="fileInput" accept="image/*" hidden />
+        <div class="dz-inner" id="dzInner">
+          <span class="dz-icon">⬆️</span>
+          <span class="dz-title">Last opp bilde av plagget</span>
+          <span class="dz-sub">Dra og slipp, eller klikk for å velge fil</span>
+        </div>
+        <img id="preview" class="preview" alt="Forhåndsvisning" hidden />
+      </label>
+      <button id="searchBtn" class="btn" disabled>Finn lignende plagg</button>
+      <button id="resetBtn" class="btn ghost" hidden>Nytt søk</button>
+    </section>
+
+    <section id="status" class="status" hidden></section>
+
+    <section id="summary" class="summary" hidden></section>
+
+    <section class="results-head" id="resultsHead" hidden>
+      <h2>Lignende plagg</h2>
+      <div class="sort">
+        <label for="sort">Sorter:</label>
+        <select id="sort">
+          <option value="similarity">Mest lik</option>
+          <option value="price-asc">Pris (lav → høy)</option>
+          <option value="price-desc">Pris (høy → lav)</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="results" class="grid"></section>
+  </main>
+
+  <footer class="foot">
+    Demo. Bytt til ekte nettbutikk-treff ved å sette <code>SERPAPI_KEY</code>, eller kjør <code>npm run embed</code> for lokal CLIP-bildegjenkjenning.
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
